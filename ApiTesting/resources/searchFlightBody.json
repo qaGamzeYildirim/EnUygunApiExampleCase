@@ -1,0 +1,8 @@
+{
+  "departure_date": "2025-10-01",
+  "from": "IST",
+  "to": "ECN",
+  "from_is_city": true,
+  "to_is_city": false,
+  "class": "ekonomi"
+}
